@@ -36,9 +36,9 @@
   <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#spectrum)"/>
 
   <!-- Terminal Status Pill -->
-  <rect x="48" y="34" width="356" height="30" rx="15" fill="#171422" stroke="#2E2846" stroke-width="1"/>
+  <rect x="48" y="34" width="218" height="30" rx="15" fill="#171422" stroke="#2E2846" stroke-width="1"/>
   <circle cx="68" cy="49" r="5" fill="#FFBE0B"/>
-  <text x="84" y="54" fill="#E4E2EC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">@debajyotidutta · debajyotidutta.com</text>
+  <text x="84" y="54" fill="#E4E2EC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">debajyotidutta.com</text>
 
   <!-- Right Identity Tag -->
   <rect x="920" y="34" width="232" height="30" rx="15" fill="#171422" stroke="#3A86FF" stroke-opacity="0.45" stroke-width="1"/>

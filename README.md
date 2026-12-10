@@ -29,7 +29,7 @@
 
 ---
 
-### Hi, I'm **Debajyoti Dutta** (`@debajyotidutta`) 👋
+### Hi, I'm **Debajyoti Dutta** 👋
 
 I am a **Senior Full Stack Developer & Cloud Engineer** at **Kibbcom India Pvt. Ltd.** in **Bangalore, India** with **5+ years** of production experience architecting low-latency APIs, resilient microservices, cross-platform apps, and high-concurrency cloud systems across **OTT streaming**, **healthcare**, and **enterprise SaaS**.
 
