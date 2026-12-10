@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Debajyoti Dutta - Senior Full Stack Developer and Cloud Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0C12"/>
+      <stop offset="55%" stop-color="#14111F"/>
+      <stop offset="100%" stop-color="#0D0C12"/>
+    </linearGradient>
+    <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFBE0B"/>
+      <stop offset="25%" stop-color="#FB5607"/>
+      <stop offset="50%" stop-color="#FF006E"/>
+      <stop offset="75%" stop-color="#8338EC"/>
+      <stop offset="100%" stop-color="#3A86FF"/>
+    </linearGradient>
+    <radialGradient id="glowViolet" cx="85%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#8338EC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8338EC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="18%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#3A86FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3A86FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="300" rx="18" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glowViolet)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glowBlue)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="17" fill="none" stroke="#2D2742" stroke-width="1.5"/>
+
+  <!-- Top Spectrum Bar -->
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#spectrum)"/>
+
+  <!-- Terminal Status Pill -->
+  <rect x="48" y="34" width="356" height="30" rx="15" fill="#171422" stroke="#2E2846" stroke-width="1"/>
+  <circle cx="68" cy="49" r="5" fill="#FFBE0B"/>
+  <text x="84" y="54" fill="#E4E2EC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">@debajyotidutta · debajyotidutta.com</text>
+
+  <!-- Right Identity Tag -->
+  <rect x="920" y="34" width="232" height="30" rx="15" fill="#171422" stroke="#3A86FF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="1036" y="54" text-anchor="middle" fill="#8EC0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Bangalore, India · 5+ Yrs</text>
+
+  <!-- Main Name & Role -->
+  <text x="48" y="122" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.5">Debajyoti Dutta</text>
+  <text x="48" y="160" fill="#FFBE0B" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Senior Full Stack Developer &amp; Cloud Engineer</text>
+  <text x="48" y="192" fill="#B6B2C8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">MERN / PERN · Next.js · React Native · Node.js · Python · Rust · AWS · GCP · Microsoft Azure (AZ-400)</text>
+
+  <!-- Metric Pills -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="48" y="224" width="242" height="44" rx="10" fill="#171424" stroke="#8338EC" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="66" y="251" fill="#FFFFFF" font-size="14" font-weight="700">~50% Latency Cut</text>
+    <text x="196" y="251" fill="#A59EC0" font-size="12.5">Backend APIs</text>
+
+    <rect x="308" y="224" width="268" height="44" rx="10" fill="#171424" stroke="#3A86FF" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="326" y="251" fill="#FFFFFF" font-size="14" font-weight="700">20K–50K Users</text>
+    <text x="440" y="251" fill="#A59EC0" font-size="12.5">Live OTT Scale</text>
+
+    <rect x="594" y="224" width="278" height="44" rx="10" fill="#171424" stroke="#FB5607" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="612" y="251" fill="#FFFFFF" font-size="14" font-weight="700">~5M Orders</text>
+    <text x="708" y="251" fill="#A59EC0" font-size="12.5">Healthcare Routing</text>
+
+    <rect x="890" y="224" width="262" height="44" rx="10" fill="#171424" stroke="#FF006E" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="908" y="251" fill="#FFFFFF" font-size="14" font-weight="700">99.9% Delivery</text>
+    <text x="1024" y="251" fill="#A59EC0" font-size="12.5">AWS SES / SNS</text>
+  </g>
+</svg>
