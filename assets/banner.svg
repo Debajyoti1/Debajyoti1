@@ -51,20 +51,20 @@
 
   <!-- Metric Pills -->
   <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
-    <rect x="48" y="224" width="242" height="44" rx="10" fill="#171424" stroke="#8338EC" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="66" y="251" fill="#FFFFFF" font-size="14" font-weight="700">~50% Latency Cut</text>
-    <text x="196" y="251" fill="#A59EC0" font-size="12.5">Backend APIs</text>
+    <rect x="48" y="216" width="262" height="56" rx="10" fill="#171424" stroke="#8338EC" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="68" y="240" fill="#FFFFFF" font-size="16" font-weight="700">~50% Latency Cut</text>
+    <text x="68" y="260" fill="#A59EC0" font-size="12.5" font-weight="500">Backend APIs &amp; Caching</text>
 
-    <rect x="308" y="224" width="268" height="44" rx="10" fill="#171424" stroke="#3A86FF" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="326" y="251" fill="#FFFFFF" font-size="14" font-weight="700">20K–50K Users</text>
-    <text x="440" y="251" fill="#A59EC0" font-size="12.5">Live OTT Scale</text>
+    <rect x="328" y="216" width="262" height="56" rx="10" fill="#171424" stroke="#3A86FF" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="348" y="240" fill="#FFFFFF" font-size="16" font-weight="700">20K–50K Users</text>
+    <text x="348" y="260" fill="#A59EC0" font-size="12.5" font-weight="500">Live OTT Streaming Scale</text>
 
-    <rect x="594" y="224" width="278" height="44" rx="10" fill="#171424" stroke="#FB5607" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="612" y="251" fill="#FFFFFF" font-size="14" font-weight="700">~5M Orders</text>
-    <text x="708" y="251" fill="#A59EC0" font-size="12.5">Healthcare Routing</text>
+    <rect x="608" y="216" width="262" height="56" rx="10" fill="#171424" stroke="#FB5607" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="628" y="240" fill="#FFFFFF" font-size="16" font-weight="700">~5M Orders</text>
+    <text x="628" y="260" fill="#A59EC0" font-size="12.5" font-weight="500">Healthcare Routing Engine</text>
 
-    <rect x="890" y="224" width="262" height="44" rx="10" fill="#171424" stroke="#FF006E" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="908" y="251" fill="#FFFFFF" font-size="14" font-weight="700">99.9% Delivery</text>
-    <text x="1024" y="251" fill="#A59EC0" font-size="12.5">AWS SES / SNS</text>
+    <rect x="888" y="216" width="264" height="56" rx="10" fill="#171424" stroke="#FF006E" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="908" y="240" fill="#FFFFFF" font-size="16" font-weight="700">99.9% Delivery</text>
+    <text x="908" y="260" fill="#A59EC0" font-size="12.5" font-weight="500">AWS SES / SNS Messaging</text>
   </g>
 </svg>
